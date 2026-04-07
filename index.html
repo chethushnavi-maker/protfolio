@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chethushnavi — Information Science Engineering student at VVCE Mysore. Passionate about technology, cybersecurity, and cloud computing." />
+  <meta name="keywords" content="Chethushnavi, portfolio, ISE student, VVCE Mysore, web developer, Java, Python" />
+  <meta name="author" content="Chethushnavi" />
+  <meta property="og:title" content="Chethushnavi | Portfolio" />
+  <meta property="og:description" content="Learning today, leading tomorrow — ISE Student at VVCE Mysore" />
+  <meta property="og:type" content="website" />
+  <title>Chethushnavi | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236b8c6b'/><text y='72' x='50' text-anchor='middle' font-size='55' font-family='serif' fill='white'>C</text></svg>" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"     aria-hidden="true"></div>
+  <div id="cursor-outline" aria-hidden="true"></div>
+
+  <!-- Bubble Canvas -->
+  <canvas id="bubble-canvas" aria-hidden="true"></canvas>
+
+  <!-- ══════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════ -->
+  <nav id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Cheth<span>u</span></a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#hero"           class="active">Home</a></li>
+        <li><a href="#about"                        >About</a></li>
+        <li><a href="#education"                    >Education</a></li>
+        <li><a href="#skills"                       >Skills</a></li>
+        <li><a href="#projects"                     >Projects</a></li>
+        <li><a href="#certifications"               >Achievements</a></li>
+        <li><a href="#contact"                      >Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile navigation">
+    <a href="#hero"           >Home</a>
+    <a href="#about"          >About</a>
+    <a href="#education"      >Education</a>
+    <a href="#skills"         >Skills</a>
+    <a href="#projects"       >Projects</a>
+    <a href="#certifications" >Achievements</a>
+    <a href="#contact"        >Contact</a>
+  </nav>
+
+  <main>
+
+    <!-- ══════════════════════════════════════
+         HERO
+    ══════════════════════════════════════ -->
+    <section id="hero" aria-label="Introduction">
+      <div class="hero-shape hero-shape-1" aria-hidden="true"></div>
+      <div class="hero-shape hero-shape-2" aria-hidden="true"></div>
+
+      <div class="hero-container">
+        <!-- Left: Text -->
+        <div class="hero-text">
+          <div class="hero-badge reveal">🎓 ISE Student · VVCE Mysore</div>
+
+          <h1 class="hero-name reveal delay-1">
+            Hi, I'm<br>
+            <span class="accent">Chethushnavi</span>
+          </h1>
+
+          <p class="hero-tagline reveal delay-2"
+             id="hero-tagline"
+             data-text='"Learning today, leading tomorrow"'>
+            "Learning today, leading tomorrow"
+          </p>
+
+          <p class="hero-about reveal delay-3">
+            Information Science Engineering student passionate about technology,
+            cybersecurity, and cloud computing. I build practical software solutions
+            and grow with every challenge.
+          </p>
+
+          <div class="hero-cta reveal delay-4">
+            <a href="#projects" class="btn-primary" id="btn-view-projects">
+              <span>View Projects</span>
+              <span>↓</span>
+            </a>
+            <a href="#contact" class="btn-secondary" id="btn-contact">
+              <span>✉</span>
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Visual -->
+        <div class="hero-visual reveal delay-2">
+          <div class="avatar-wrap">
+            <div class="avatar-ring"   aria-hidden="true"></div>
+            <div class="avatar-ring-2" aria-hidden="true"></div>
+            <div class="avatar-circle" role="img" aria-label="Chethushnavi — initials avatar">
+              CR
+            </div>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <div class="stat-num">1+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">2</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">2024</div>
+              <div class="stat-label">Batch</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         ABOUT
+    ══════════════════════════════════════ -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">About Me</span>
+          <h2 class="section-title reveal delay-1" id="about-title">Who I Am</h2>
+          <div class="section-divider reveal delay-2"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h3>A curious engineer in the making 🌱</h3>
+            <p>
+              I am an Information Science Engineering student at VVCE Mysore with a strong
+              interest in technology, cybersecurity, and cloud computing. I enjoy building
+              practical software solutions and continuously improving my technical and
+              problem-solving skills.
+            </p>
+            <p>
+              My goal is to contribute to innovative projects while growing into a skilled
+              and impactful engineer. I believe in learning by doing and embrace every
+              opportunity to explore new technologies.
+            </p>
+
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/chethushnavi-r-04558b351"
+                 class="social-btn"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 id="link-linkedin"
+                 aria-label="LinkedIn Profile">
+                <span>🔗</span> LinkedIn
+              </a>
+              <a href="https://github.com/chethushnavi-maker"
+                 class="social-btn"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 id="link-github"
+                 aria-label="GitHub Profile">
+                <span>⌥</span> GitHub
+              </a>
+              <a href="mailto:chethushnavi@gmail.com"
+                 class="social-btn"
+                 id="link-email"
+                 aria-label="Send Email">
+                <span>✉</span> Email
+              </a>
+            </div>
+          </div>
+
+          <div class="about-details reveal delay-1">
+            <div class="detail-item">
+              <div class="detail-icon">📍</div>
+              <div class="detail-info">
+                <div class="detail-label">Location</div>
+                <div class="detail-value">Mysore, Karnataka</div>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon">🎓</div>
+              <div class="detail-info">
+                <div class="detail-label">Degree</div>
+                <div class="detail-value">B.E. Information Science Engineering</div>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon">🏫</div>
+              <div class="detail-info">
+                <div class="detail-label">University</div>
+                <div class="detail-value">VVCE Mysore</div>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon">📅</div>
+              <div class="detail-info">
+                <div class="detail-label">Expected Graduation</div>
+                <div class="detail-value">2028</div>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon">💡</div>
+              <div class="detail-info">
+                <div class="detail-label">Interests</div>
+                <div class="detail-value">Cybersecurity · Cloud · Software Dev</div>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon">🗣️</div>
+              <div class="detail-info">
+                <div class="detail-label">Languages</div>
+                <div class="detail-value">English · Kannada</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         EDUCATION
+    ══════════════════════════════════════ -->
+    <section id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">Education</span>
+          <h2 class="section-title reveal delay-1" id="education-title">Academic Journey</h2>
+          <p class="section-subtitle reveal delay-2">Building a strong foundation, one milestone at a time.</p>
+          <div class="section-divider reveal delay-3"></div>
+        </div>
+
+        <div class="edu-timeline">
+
+          <!-- Card 1 -->
+          <article class="edu-card reveal">
+            <div class="edu-dot" aria-hidden="true">🎓</div>
+            <div class="edu-body">
+              <span class="edu-year">2024 – 2028 · Current</span>
+              <h3 class="edu-degree">Bachelor of Engineering — Information Science</h3>
+              <div class="edu-school">Vidya Vikas College of Engineering (VVCE), Mysore</div>
+              <div class="edu-meta">
+                <span class="edu-badge">Karnataka</span>
+                <span class="edu-badge score">In Progress</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="edu-card reveal delay-1">
+            <div class="edu-dot" aria-hidden="true">📚</div>
+            <div class="edu-body">
+              <span class="edu-year">2022 – 2024</span>
+              <h3 class="edu-degree">12th Grade — Pre-University (Science)</h3>
+              <div class="edu-school">Excellent PU College, Mangalore</div>
+              <div class="edu-meta">
+                <span class="edu-badge">Karnataka Board</span>
+                <span class="edu-badge score">88%</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="edu-card reveal delay-2">
+            <div class="edu-dot" aria-hidden="true">🏫</div>
+            <div class="edu-body">
+              <span class="edu-year">2022</span>
+              <h3 class="edu-degree">10th Grade — CBSE</h3>
+              <div class="edu-school">JSS Public School, Mysore</div>
+              <div class="edu-meta">
+                <span class="edu-badge">CBSE Board</span>
+                <span class="edu-badge score">86%</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SKILLS
+    ══════════════════════════════════════ -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">Skills</span>
+          <h2 class="section-title reveal delay-1" id="skills-title">Technical Arsenal</h2>
+          <p class="section-subtitle reveal delay-2">Languages, tools, and frameworks I work with.</p>
+          <div class="section-divider reveal delay-3"></div>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <div class="skill-group-icon">⌨️</div>
+              <h3 class="skill-group-title">Programming Languages</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">C</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal delay-1">
+            <div class="skill-group-header">
+              <div class="skill-group-icon">🌐</div>
+              <h3 class="skill-group-title">Web Technologies</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal delay-2">
+            <div class="skill-group-header">
+              <div class="skill-group-icon">🗄️</div>
+              <h3 class="skill-group-title">Databases</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">MySQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal delay-1">
+            <div class="skill-group-header">
+              <div class="skill-group-icon">🛠️</div>
+              <h3 class="skill-group-title">Tools & Platforms</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">LeetCode</span>
+              <span class="skill-tag">VS Code</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal delay-2">
+            <div class="skill-group-header">
+              <div class="skill-group-icon">📊</div>
+              <h3 class="skill-group-title">Data Science</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Python (DS Basics)</span>
+              <span class="skill-tag">Data Analysis</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal delay-3">
+            <div class="skill-group-header">
+              <div class="skill-group-icon">🔌</div>
+              <h3 class="skill-group-title">Hardware / IoT</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Arduino</span>
+              <span class="skill-tag">Embedded Basics</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal delay-1">
+            <div class="skill-group-header">
+              <div class="skill-group-icon">🤝</div>
+              <h3 class="skill-group-title">Soft Skills</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Communication</span>
+              <span class="skill-tag">Teamwork</span>
+              <span class="skill-tag">Time Management</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         PROJECTS
+    ══════════════════════════════════════ -->
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">Projects</span>
+          <h2 class="section-title reveal delay-1" id="projects-title">What I've Built</h2>
+          <p class="section-subtitle reveal delay-2">Practical solutions built to solve real problems.</p>
+          <div class="section-divider reveal delay-3"></div>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal" id="project-quiz-system">
+            <div class="project-banner" aria-hidden="true">🎯</div>
+            <div class="project-body">
+              <span class="project-cat">EdTech</span>
+              <h3 class="project-title">Console-Based Quiz System</h3>
+              <p class="project-desc">
+                Developed a console-based quiz system enabling automated evaluation and
+                improving scoring accuracy. The system handles question delivery, answer
+                validation, and instant score calculation — eliminating manual evaluation
+                errors and improving efficiency.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Java</span>
+                <span class="tech-badge">OOP</span>
+                <span class="tech-badge">Console App</span>
+              </div>
+              <span class="project-status">Completed</span>
+            </div>
+          </article>
+
+          <!-- Placeholder card to keep grid balanced -->
+          <article class="project-card reveal delay-1" id="project-coming-soon"
+                   style="border: 2px dashed var(--border); background: transparent; box-shadow: none;">
+            <div class="project-banner"
+                 style="background: linear-gradient(135deg,rgba(107,140,107,0.12),rgba(193,127,90,0.08));"
+                 aria-hidden="true">🚀</div>
+            <div class="project-body" style="justify-content:center;align-items:center;text-align:center;">
+              <h3 class="project-title" style="color:var(--text-muted);">Next Project</h3>
+              <p class="project-desc" style="font-style:italic;">
+                Currently working on something exciting. Stay tuned!
+              </p>
+              <span class="project-status" style="color:var(--secondary);">
+                In Progress
+              </span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CERTIFICATIONS & ACHIEVEMENTS
+    ══════════════════════════════════════ -->
+    <section id="certifications" aria-labelledby="cert-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">Achievements</span>
+          <h2 class="section-title reveal delay-1" id="cert-title">Certifications & Activities</h2>
+          <p class="section-subtitle reveal delay-2">Recognition of learning and community involvement.</p>
+          <div class="section-divider reveal delay-3"></div>
+        </div>
+
+        <div class="cert-grid">
+
+          <div class="cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">🏛️</div>
+            <div class="cert-info">
+              <h3 class="cert-title">Ethical Leadership Through Giving Voice to Values</h3>
+              <div class="cert-issuer">University of Virginia</div>
+              <span class="cert-year">2025</span>
+            </div>
+          </div>
+
+          <div class="cert-card reveal delay-1">
+            <div class="cert-icon" aria-hidden="true">☕</div>
+            <div class="cert-info">
+              <h3 class="cert-title">Introduction to Object-Oriented Programming with Java</h3>
+              <div class="cert-issuer">LearnQuest</div>
+              <span class="cert-year">2025</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="activities-row">
+          <div class="activity-badge reveal delay-2">
+            <span class="badge-icon">🌿</span>
+            <div>
+              <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-light);margin-bottom:2px;">Leadership</div>
+              <div>NSS Member — National Service Scheme</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CONTACT
+    ══════════════════════════════════════ -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal">Get In Touch</span>
+          <h2 class="section-title reveal delay-1" id="contact-title">Let's Connect</h2>
+          <p class="section-subtitle reveal delay-2">Have a question or want to collaborate? I'd love to hear from you!</p>
+          <div class="section-divider reveal delay-3"></div>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Contact Info -->
+          <div class="contact-info reveal">
+            <h3>Say Hello 👋</h3>
+            <p>
+              Whether you want to discuss a project, share an opportunity, or
+              just connect — feel free to reach out through any of the channels below.
+            </p>
+
+            <div class="contact-items">
+              <a href="mailto:chethushnavi@gmail.com"
+                 class="contact-item"
+                 id="contact-email"
+                 aria-label="Send email to chethushnavi@gmail.com">
+                <div class="contact-item-icon">✉</div>
+                <div class="contact-item-text">
+                  <div class="contact-item-label">Email</div>
+                  <div class="contact-item-val">chethushnavi@gmail.com</div>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/chethushnavi-r-04558b351"
+                 class="contact-item"
+                 id="contact-linkedin"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 aria-label="LinkedIn Profile">
+                <div class="contact-item-icon">🔗</div>
+                <div class="contact-item-text">
+                  <div class="contact-item-label">LinkedIn</div>
+                  <div class="contact-item-val">chethushnavi-r</div>
+                </div>
+              </a>
+
+              <a href="https://github.com/chethushnavi-maker"
+                 class="contact-item"
+                 id="contact-github"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 aria-label="GitHub Profile">
+                <div class="contact-item-icon">⌥</div>
+                <div class="contact-item-text">
+                  <div class="contact-item-label">GitHub</div>
+                  <div class="contact-item-val">chethushnavi-maker</div>
+                </div>
+              </a>
+
+              <div class="contact-item" style="cursor:default;">
+                <div class="contact-item-icon">📍</div>
+                <div class="contact-item-text">
+                  <div class="contact-item-label">Location</div>
+                  <div class="contact-item-val">Mysore, Karnataka, India</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Resume Download Button -->
+            <div style="margin-top:1.75rem;">
+              <a href="#"
+                 id="btn-resume"
+                 class="btn-primary"
+                 download="Chethushnavi_Resume.pdf"
+                 aria-label="Download Resume"
+                 onclick="downloadResume(event)"
+                 style="width:100%;justify-content:center;">
+                <span>⬇</span>
+                <span>Download Resume</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="reveal delay-1">
+            <div class="contact-form">
+              <form id="contact-form" novalidate aria-label="Contact form">
+                <div class="form-group">
+                  <label for="form-name">Your Name</label>
+                  <input type="text"
+                         id="form-name"
+                         name="name"
+                         placeholder="John Doe"
+                         required
+                         autocomplete="name" />
+                </div>
+
+                <div class="form-group">
+                  <label for="form-email">Email Address</label>
+                  <input type="email"
+                         id="form-email"
+                         name="email"
+                         placeholder="john@example.com"
+                         required
+                         autocomplete="email" />
+                </div>
+
+                <div class="form-group">
+                  <label for="form-subject">Subject</label>
+                  <input type="text"
+                         id="form-subject"
+                         name="subject"
+                         placeholder="Let's collaborate on…" />
+                </div>
+
+                <div class="form-group">
+                  <label for="form-message">Message</label>
+                  <textarea id="form-message"
+                            name="message"
+                            placeholder="Hi Chethushnavi, I'd love to connect about…"
+                            required></textarea>
+                </div>
+
+                <button type="submit"
+                        id="btn-send-message"
+                        class="btn-primary"
+                        style="width:100%;justify-content:center;">
+                  <span>✈</span>
+                  <span>Send Message</span>
+                </button>
+              </form>
+
+              <div id="form-success" class="form-success" role="alert">
+                <div class="success-icon">🌿</div>
+                <h4>Message Sent!</h4>
+                <p>Thank you for reaching out. I'll get back to you soon!</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-logo">Cheth<span>u</span></div>
+    <p class="footer-tagline">"Learning today, leading tomorrow"</p>
+
+    <ul class="footer-links" role="list">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="footer-divider"></div>
+
+    <p class="footer-copy">
+      &copy; 2026 <span>Chethushnavi</span>. Crafted with 🌿 from Mysore, Karnataka.
+    </p>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Scroll back to top" title="Back to top">↑</button>
+
+  <!-- ══════════════════════════════════════
+       RESUME — Embedded as a simple stub
+       (Replace the href below with a real
+        base64 PDF string when available)
+  ══════════════════════════════════════ -->
+  <script>
+    // Resume download — generates a styled placeholder PDF-like page
+    // Replace the base64 string below with a real PDF when available.
+    function downloadResume(e) {
+      e.preventDefault();
+
+      // Simple text-based resume since no PDF file is provided
+      const resumeHTML = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>Chethushnavi — Resume</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Nunito',sans-serif;background:#faf6f1;color:#3a3028;padding:48px;max-width:800px;margin:0 auto;line-height:1.6;}
+  h1{font-family:'Lora',serif;font-size:2.4rem;color:#6b8c6b;margin-bottom:4px;}
+  .subtitle{font-size:1rem;color:#c17f5a;font-style:italic;margin-bottom:8px;}
+  .contact-line{font-size:0.85rem;color:#7a6e65;margin-bottom:32px;}
+  h2{font-family:'Lora',serif;font-size:1.1rem;color:#6b8c6b;border-bottom:2px solid #e8ddd3;padding-bottom:6px;margin:24px 0 12px;}
+  p,li{font-size:0.92rem;color:#3a3028;margin-bottom:6px;}
+  ul{padding-left:18px;}
+  .item{margin-bottom:14px;}
+  .item-head{font-weight:700;color:#3a3028;}
+  .item-sub{font-size:0.85rem;color:#7a6e65;}
+  .tags span{display:inline-block;background:rgba(107,140,107,0.12);color:#4f6e4f;border-radius:20px;padding:2px 12px;font-size:0.78rem;font-weight:700;margin:3px 3px 0 0;}
+  @media print{body{padding:24px;}}
+</style>
+</head>
+<body>
+<h1>Chethushnavi</h1>
+<div class="subtitle">"Learning today, leading tomorrow"</div>
+<div class="contact-line">
+  📍 Mysore, Karnataka &nbsp;|&nbsp;
+  ✉ chethushnavi@gmail.com &nbsp;|&nbsp;
+  🔗 linkedin.com/in/chethushnavi-r-04558b351 &nbsp;|&nbsp;
+  ⌥ github.com/chethushnavi-maker
+</div>
+
+<h2>About</h2>
+<p>Information Science Engineering student at VVCE Mysore with a strong interest in technology, cybersecurity, and cloud computing. I enjoy building practical software solutions and continuously improving my technical and problem-solving skills.</p>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="item-head">B.E. Information Science Engineering — VVCE Mysore</div>
+  <div class="item-sub">2024 – 2028 | Karnataka</div>
+</div>
+<div class="item">
+  <div class="item-head">12th Grade (PUC) — Excellent PU College, Mangalore</div>
+  <div class="item-sub">2024 | 88%</div>
+</div>
+<div class="item">
+  <div class="item-head">10th Grade (CBSE) — JSS Public School, Mysore</div>
+  <div class="item-sub">2022 | 86%</div>
+</div>
+
+<h2>Skills</h2>
+<div class="tags">
+  <span>Python</span><span>Java</span><span>C</span>
+  <span>HTML5</span><span>CSS3</span>
+  <span>SQL</span><span>MySQL</span>
+  <span>GitHub</span><span>LeetCode</span>
+  <span>Arduino</span>
+  <span>Communication</span><span>Teamwork</span><span>Time Management</span>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="item-head">Console-Based Quiz System</div>
+  <div class="item-sub">EdTech | Java | Completed</div>
+  <p>Automated quiz system with question delivery, answer validation, and instant score calculation. Eliminates manual evaluation errors and improves efficiency.</p>
+</div>
+
+<h2>Certifications</h2>
+<ul>
+  <li>Ethical Leadership Through Giving Voice to Values — University of Virginia (2025)</li>
+  <li>Introduction to Object-Oriented Programming with Java — LearnQuest (2025)</li>
+</ul>
+
+<h2>Leadership & Activities</h2>
+<ul>
+  <li>NSS Member — National Service Scheme</li>
+</ul>
+</body>
+</html>`;
+
+      const blob = new Blob([resumeHTML], {type: 'text/html'});
+      const url  = URL.createObjectURL(blob);
+      const a    = document.createElement('a');
+      a.href     = url;
+      a.download = 'Chethushnavi_Resume.html';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
